@@ -16,7 +16,7 @@ nearest *even* integer.
 You can install the development version of roundR like so:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+devtools::install_github("meganmc02/roundR")
 ```
 
 ## Example
